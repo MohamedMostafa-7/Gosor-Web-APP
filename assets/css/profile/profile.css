@@ -1,0 +1,326 @@
+p {
+    color: var(--text-color);
+}
+
+h3 {
+    font-size: 0.87rem;
+    font-weight: 500;
+}
+
+.container-fluid {
+    padding: 0 !important;
+}
+
+aside {
+    display: none !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 288px !important;
+    height: 100vh;
+    background-color: var(--color-sideBar);
+    z-index: 1;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+aside .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.4rem;
+    padding: 0 1.4rem;
+}
+
+aside .top .logo {
+    display: flex;
+    gap: 0.8rem;
+}
+
+aside .top .close {
+    display: none;
+}
+
+aside .sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+aside .sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 10px 24px;
+    gap: 1rem;
+    border-radius: 12px;
+    transition: all 300ms ease;
+}
+
+aside .sidebar a:hover {
+    background-color: #CDE4DE;
+}
+
+/* ---------- Sidebar Icons ---------- */
+aside .sidebar a:nth-child(1) span,
+aside .sidebar a:nth-child(2) span,
+aside .sidebar a:nth-child(3) span,
+aside .sidebar a:nth-child(4) span {
+    padding: 7px;
+    border-radius: 8px;
+}
+
+/* ---------- Sidebar Top ---------- */
+aside .sidebar .sidebar-top a:nth-child(1) span {
+    background-color: var(--backColor-newTask);
+}
+
+aside .sidebar .sidebar-top a:nth-child(2) span {
+    background-color: var(--backColor-progress);
+}
+
+aside .sidebar .sidebar-top a:nth-child(3) span {
+    background-color: var(--backColor-completedTask);
+}
+
+aside .sidebar .sidebar-top a:nth-child(4) span {
+    background-color: var(--backColor-outDated);
+}
+
+/* ---------- Sidebar Down ---------- */
+aside .sidebar .sidebar-controls a:nth-child(1) span,
+aside .sidebar .sidebar-controls a:nth-child(2) span,
+aside .sidebar .sidebar-controls a:nth-child(3) span,
+aside .sidebar .sidebar-controls a:nth-child(4) span {
+    background-color: #DFECE9;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    padding-left: 288px !important;
+}
+
+main .contentWrapper {
+    width: 100%;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.headContent {
+    width: 100%;
+    margin: 40px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.headContent .headInfo p {
+    color: var(--text-color);
+    font-size: 17px;
+}
+
+.headActions {
+    display: flex;
+    align-items: center;
+}
+
+#btnNewTask {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--secondary-color) !important;
+    color: var(--main-color) !important;
+    border: 1px dashed var(--main-color);
+    border-radius: 6px;
+    padding: 8px 22px;
+    font-weight: 450;
+    transition: all 0.2s ease-in-out !important;
+}
+
+#btnNewTask:hover {
+    background-color: #cbf8e3 !important;
+}
+
+#btnNewTask:active {
+    transition: all 0.3ms ease-in-out;
+    border: 2px dashed var(--main-color) !important;
+}
+
+#btnFilter {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 8px 25px;
+    border: 1px solid #0000001A;
+    background-color: transparent;
+    color: #000;
+    transition: all 0.2s ease-in-out !important;
+}
+
+#btnFilter:hover {
+    background-color: #d3d4d5 !important;
+}
+
+#btnFilter:active {
+    background-color: #c6c7c8 !important;
+}
+
+#filterMenu {
+    padding: 8px;
+}
+
+#filterMenu li {
+    margin-bottom: 10px;
+}
+
+#filterMenu .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 12px;
+    border-radius: 12px;
+    background: #f6fbf9;
+}
+
+#filterMenu .dropdown-item::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #cfeae4;
+    flex: 0 0 8px;
+}
+
+/* hover all items list */
+#filterMenu li:nth-child(1) .dropdown-item:hover,
+#filterMenu li:nth-child(2) .dropdown-item:hover,
+#filterMenu li:nth-child(3) .dropdown-item:hover,
+#filterMenu li:nth-child(4) .dropdown-item:hover {
+    color: #fff;
+}
+
+/* list items colors */
+#filterMenu li:nth-child(1) .dropdown-item {
+    background: #eef7f5;
+}
+
+#filterMenu li:nth-child(1) .dropdown-item::before {
+    background: #bfe6d2;
+}
+
+#filterMenu li:nth-child(1) .dropdown-item:hover {
+    background: #09b45c;
+}
+
+#filterMenu li:nth-child(1) .dropdown-item:focus {
+    background: #00a04d;
+}
+
+#filterMenu li:nth-child(2) .dropdown-item {
+    background: #fff7e8;
+}
+
+#filterMenu li:nth-child(2) .dropdown-item::before {
+    background: #ffe8a8;
+}
+
+#filterMenu li:nth-child(2) .dropdown-item:hover {
+    background: #fabf1f;
+}
+
+#filterMenu li:nth-child(2) .dropdown-item:focus {
+    background: #f0b105;
+}
+
+#filterMenu li:nth-child(3) .dropdown-item {
+    background: #f3eeff;
+}
+
+#filterMenu li:nth-child(3) .dropdown-item::before {
+    background: #d8cfff;
+}
+
+#filterMenu li:nth-child(3) .dropdown-item:hover {
+    background: #694bec;
+}
+
+#filterMenu li:nth-child(3) .dropdown-item:focus {
+    background: #5233cc;
+}
+
+#filterMenu li:nth-child(4) .dropdown-item {
+    background: #fff0f4;
+}
+
+#filterMenu li:nth-child(4) .dropdown-item::before {
+    background: #ffd7e6;
+}
+
+#filterMenu li:nth-child(4) .dropdown-item:hover {
+    background: #ff327d;
+}
+
+#filterMenu li:nth-child(4) .dropdown-item:focus {
+    background: #db2467;
+}
+
+#btnBell {
+    padding: 11px;
+}
+
+#btnBell i {
+    font-size: 20px;
+}
+
+.card {
+    padding: 16px 9px !important;
+}
+
+.card-header {
+    background-color: transparent !important;
+}
+
+.card-header h6 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.card-header p {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+.dateAddTask p {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.statusTask {
+    gap: 4px;
+}
+
+.statusTask p {
+    font-size: 12px;
+    font-weight: 600;
+    color: #000;
+}
+
+.statusTask #changeStatus {
+    font-size: 12px;
+    color: var(--main-color);
+    font-weight: 500;
+    text-decoration: underline;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+}

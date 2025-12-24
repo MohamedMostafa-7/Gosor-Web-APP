@@ -1,0 +1,88 @@
+/* Reset بسيط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    appearance: none;
+    list-style: none;
+    border: 0;
+    text-decoration: none;
+}
+
+/* ----------------- ROOT VARIABLES ----------------- */
+:root {
+    --main-color: #007F5F;
+    --main-color-hover: #006644;
+    --secondary-color: #E6F2EF;
+    --secondary-color-hover: #C2D7D0;
+    --color-sideBar: #EBF2F0;
+    --backColor-newTask: #AAD4C9;
+    --backColor-progress: #FFEDC1;
+    --backColor-completedTask: #E3E0FC;
+    --backColor-outDated: #FCD0E6;
+    --text-color: #797979;
+    --white-color: #fff;
+    --dark-color: #333;
+
+
+    --border-radius-1: 0.4rem;
+    --border-radius-2: 0.8rem;
+    --border-radius-3: 1.2rem;
+
+    --padding-1: 1.2rem;
+}
+
+/* الخط الأساسي */
+
+html {
+    font-size: 14px;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: "Roboto", sans-serif;
+    color: #000;
+}
+
+/* الروابط */
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-space-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pointer {
+    cursor: pointer;
+}

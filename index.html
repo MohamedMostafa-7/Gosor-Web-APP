@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gosor To Do Web</title>
+    <link rel="icon" href="../assets/images/iconLogo.png">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <style>
+        body,
+        html {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #fff;
+        }
+
+        .logo {
+            opacity: 0;
+            transform: scale(0.8);
+            animation: fadeInOut 3s forwards;
+        }
+
+        @keyframes fadeInOut {
+            0% {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            70% {
+                opacity: 0.9;
+                transform: scale(1.5);
+            }
+
+            75% {
+                opacity: 0.8;
+                transform: scale(1.5);
+            }
+
+            100% {
+                opacity: 0;
+                transform: scale(10);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <img src="assets/images/Gosor-Logo.png" alt="Gosor Logo" class="logo" width="200">
+
+    <script>
+        setTimeout(() => {
+            window.location.href = "./auth/auth.html";
+        }, 5000); // بعد 3 ثواني يروح للـ Login
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gosor To Do Web | Register</title>
+    <link rel="icon" href="../assets/images/iconLogo.png">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <!-- Google Fonts Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Global css -->
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <!-- Notyf CDN CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notyf/notyf.min.css">
+    <!-- login CSS -->
+    <link rel="stylesheet" href="../assets/css/auth/auth.css">
+</head>
+
+<body>
+    <!-- Div رئيسي يلف كل الصفحة -->
+    <div id="login-page">
+        <!-- Container -->
+        <div class="container-fluid vh-100 d-flex justify-content-center align-items-center">
+            <div class="row w-100 p-4 authRow">
+                <!-- Register Card -->
+                <div id="registerPage"
+                    class="formCard col-12 col-md-6 d-flex justify-content-center align-items-center">
+                    <div class="card border-0 p-4 w-100" style="max-width: 400px;">
+                        <h2 class="text-center">Create Account</h2>
+                        <p class="text-center login-title">Create a new account for free</p>
+                        <form id="registerForm">
+                            <div class="mb-4 inputsForm">
+                                <label for="userName" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="userName" name="userName"
+                                    placeholder="User Name">
+                            </div>
+                            <div class="mb-4 inputsForm">
+                                <label for="email" class="form-label font">Email</label>
+                                <input type="email" class="form-control" id="emailRegister" name="emailRegister"
+                                    placeholder="Enter your email">
+                            </div>
+                            <div class="mb-4 inputsForm">
+                                <label for="password" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="passwordRegister"
+                                    name="passwordRegister" placeholder="Enter your password">
+                                <span class="toggle-password" data-target="passwordRegister">
+                                    <i class="fa-regular fa-eye"></i>
+                                </span>
+                            </div>
+
+                            <div class="mb-4 inputsForm">
+                                <label for="confirmPassword" class="form-label">Confirm Password</label>
+                                <input type="password" class="form-control" id="confirmPassword" name="confirmPassword"
+                                    placeholder="Enter your password">
+                                <span class="toggle-password" data-target="confirmPassword">
+                                    <i class="fa-regular fa-eye"></i>
+                                </span>
+                            </div>
+                            <button id="register" class="btn w-100">Register</button>
+                        </form>
+                        <p class="text-center mt-4 login-footer">Already have an account? <a href="#"
+                                onclick="showLogin()">Login here</a></p>
+                    </div>
+                </div>
+
+
+
+
+
+
+                <!-- Login Card -->
+                <div id="loginPage"
+                    class="formCard col-12 col-md-6 d-flex justify-content-center align-items-center hiddenForm">
+                    <div class="card border-0 p-4 w-100" style="max-width: 400px;">
+                        <h2 class="text-center">Login</h2>
+                        <p class="text-center login-title">Login to your account</p>
+                        <form id="loginForm">
+                            <div class="mb-4 inputsForm">
+                                <label for="email" class="form-label font">Email</label>
+                                <input type="email" class="form-control" id="emailLogin" name="username"
+                                    placeholder="Enter your email">
+                            </div>
+                            <div class="mb-4 inputsForm">
+                                <label for="password" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="passwordLogin" name="passwordLogin"
+                                    placeholder="Enter your password">
+                                <span class="toggle-password" data-target="passwordLogin">
+                                    <i class="fa-regular fa-eye"></i>
+                                </span>
+                            </div>
+
+                            <button id="login" class="btn  w-100">Login</button>
+                        </form>
+                        <p class="text-center mt-4 login-footer">Don't have an account? <a href="#"
+                                onclick="showRegister()">Create account</a></p>
+                    </div>
+                </div>
+
+                <!-- Image -->
+                <div class="col-12 col-md-6 d-md-flex d-none justify-content-center align-items-center">
+                    <img src="../assets/images/authImage.png" class="img-fluid" alt="Auth Image" loading="lazy">
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+    <!-- Cookies CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Notyf CDN JS -->
+    <script src="https://cdn.jsdelivr.net/npm/notyf/notyf.min.js"></script>
+    <!-- Register JS Main -->
+    <script src="../assets/js/auth/auth.js"></script>
+</body>
+
+
+</html>
